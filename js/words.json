@@ -1043,6 +1043,107 @@
         "level": "B1"
       }
     ]
+  },
+  {
+    "lesson": "Kingsway 3",
+    "words": [
+      {
+        "word": "Curtain",
+        "meaning": "Pərdə",
+        "pronunciation_az": "Körtin",
+        "example": "Please open the curtain.",
+        "example_az": "Zəhmət olmasa, pərdəni aç.",
+        "level": "A1"
+      },
+      {
+        "word": "Tidy up",
+        "meaning": "Yığışdırmaq, qaydaya salmaq",
+        "pronunciation_az": "Taydi ap",
+        "example": "I tidy up my room every day.",
+        "example_az": "Mən otağımı hər gün yığışdırıram.",
+        "level": "A2"
+      },
+      {
+        "word": "Taste",
+        "meaning": "Dad / dadmaq",
+        "pronunciation_az": "Teyst",
+        "example": "This soup tastes delicious.",
+        "example_az": "Bu şorbanın dadı çox ləzzətlidir.",
+        "level": "A1"
+      },
+      {
+        "word": "Tidy",
+        "meaning": "Səliqəli, qaydalı",
+        "pronunciation_az": "Taydi",
+        "example": "Her desk is always tidy.",
+        "example_az": "Onun masası hər zaman səliqəlidir.",
+        "level": "A2"
+      },
+      {
+        "word": "High quality",
+        "meaning": "Yüksək keyfiyyət",
+        "pronunciation_az": "Hay kvoliti",
+        "example": "This shop sells high quality clothes.",
+        "example_az": "Bu mağaza yüksək keyfiyyətli paltarlar satır.",
+        "level": "B1"
+      },
+      {
+        "word": "Carry",
+        "meaning": "Daşımaq, aparmaq",
+        "pronunciation_az": "Kəri",
+        "example": "Can you carry this bag for me?",
+        "example_az": "Bu çantanı mənim üçün daşıya bilərsən?",
+        "level": "A1"
+      },
+      {
+        "word": "Surrounded",
+        "meaning": "Əhatə olunmuş, əhatələnmiş",
+        "pronunciation_az": "Səraundid",
+        "example": "The village is surrounded by mountains.",
+        "example_az": "Kənd dağlarla əhatə olunub.",
+        "level": "B1"
+      },
+      {
+        "word": "Laugh",
+        "meaning": "Gülmək",
+        "pronunciation_az": "Laf",
+        "example": "We laugh at funny jokes.",
+        "example_az": "Biz gülmüli zarafatlara gülürük.",
+        "level": "A1"
+      },
+      {
+        "word": "Comprehension",
+        "meaning": "Anlama, qavrama",
+        "pronunciation_az": "Komprihenşın",
+        "example": "Reading improves your comprehension.",
+        "example_az": "Oxu anlama qabiliyyətini artırır.",
+        "level": "B1"
+      },
+      {
+        "word": "Almost",
+        "meaning": "Az qala, demək olar ki, təqribən",
+        "pronunciation_az": "Olmost",
+        "example": "It is almost midnight.",
+        "example_az": "Gecə yarı olmağa az qalıb.",
+        "level": "A1"
+      },
+      {
+        "word": "Responsibility",
+        "meaning": "Məsuliyyət",
+        "pronunciation_az": "Risponsibiliti",
+        "example": "Taking care of a pet is a big responsibility.",
+        "example_az": "Evcil heyvana qulluq etmək böyük məsuliyyətdir.",
+        "level": "B1"
+      },
+      {
+        "word": "Custom",
+        "meaning": "Adət, ənənə",
+        "pronunciation_az": "Kastəm",
+        "example": "This is an old custom in our village.",
+        "example_az": "Bu, kəndimizdə köhnə bir adətdir.",
+        "level": "A2"
+      }
+    ]
   }
 ]
 
